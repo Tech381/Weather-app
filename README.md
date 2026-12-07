@@ -30,7 +30,7 @@
       <sub><b> home page</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshot 2026-12-07 192622.png"/><br />
+      <img src="Screenshot 2026-12-07 192622.png"/><br />
       <sub><b>Weather page[</b></sub>
     </td>
     </td>
